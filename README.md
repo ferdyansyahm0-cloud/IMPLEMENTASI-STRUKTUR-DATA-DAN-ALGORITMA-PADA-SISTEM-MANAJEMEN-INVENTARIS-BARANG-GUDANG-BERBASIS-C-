@@ -1,8 +1,7 @@
-# Sistem Manajemen Inventaris Barang Gudang (C++)
+# IMPLEMENTASI-STRUKTUR-DATA-DAN-ALGORITMA-PADA-SISTEM-MANAJEMEN-INVENTARIS-BARANG-GUDANG-BERBASIS-C++
 
-Prototipe aplikasi berbasis console (terminal) untuk mengelola inventaris barang gudang, dibuat dengan C++ sebagai media pembelajaran penerapan **struktur data** dan **algoritma**.
-
-Proyek ini merupakan bagian dari tugas final project mata kuliah Struktur Data, Dosen Pengampu Rizky Tito Prasetyo, S.Si, M.T, Program Studi D-III Sistem Informasi, Fakultas Ilmu Komputer, Universitas Pembangunan Nasional "Veteran" Jakarta (2026).
+Prototipe aplikasi berbasis console (terminal) untuk mengelola inventaris barang gudang, dibuat dengan C++ sebagai media pembelajaran penerapan struktur data dan algoritma.
+Proyek ini merupakan bagian dari tugas final project mata kuliah Struktur Data, Dosen Pengampu Rizky Tito Prasetyo, S.Si, M.T, Program Studi D-3 Sistem Informasi, Fakultas Ilmu Komputer, Universitas Pembangunan Nasional "Veteran" Jakarta (2026).
 
 ## Fitur
 
@@ -66,11 +65,11 @@ g++ -std=c++17 -o inventaris main.cpp
 inventaris.exe
 ```
 
-> Ganti `main.cpp` dengan nama file kode sumber yang kamu gunakan.
+> `inventaris_gudang.cpp`
 
 ## Penyimpanan Data
 
-- Data inventaris disimpan di file teks `data_inventaris.txt`, satu barang per baris, dengan pemisah `|`.
+- Data inventaris disimpan di file teks `inventaris_gudang.txt`, satu barang per baris, dengan pemisah `|`.
 - Data dimuat otomatis saat program dijalankan, dan disimpan saat memilih menu **0 (Simpan dan keluar)**.
 - Riwayat transaksi (stack) dan antrean permintaan (queue) hanya tersimpan di memori selama program berjalan, sehingga kosong lagi saat program dijalankan ulang.
 
@@ -93,7 +92,7 @@ Barang keluar  : GDG-003 sebanyak 20 (stok 4) -> ditolak, stok tetap 4
 
 ## Pengujian
 
-Pengujian dilakukan dengan metode **Black Box Testing** menggunakan data valid dan tidak valid. Dalam makalah, 11 skenario uji dinyatakan lulus, meliputi tambah barang, kode duplikat, pencarian, stok melebihi batas, input negatif, undo, pengurutan, antrean FIFO, peringatan stok, serta simpan dan muat ulang data.
+Pengujian dilakukan dengan metode **Black Box Testing** menggunakan data valid dan tidak valid. Dalam final project ini, 11 skenario uji dinyatakan lulus, meliputi tambah barang, kode duplikat, pencarian, stok melebihi batas, input negatif, undo, pengurutan, antrean FIFO, peringatan stok, serta simpan dan muat ulang data.
 
 ## Keterbatasan
 
@@ -120,4 +119,4 @@ Dosen pengampu: Rizky Tito Prasetyo, S.Si, M.T.I
 | Muhammad Kurniawan | 2610501078 | Materi, artikel, perapian Bab II, daftar pustaka |
 | Muhammad Ferdyansyah | 2610501077 | Bab I, tambahan Bab II, perapian Bab IV, daftar pustaka |
 | Zahra Farras Fitriani | 2610501092 | Materi dan perapian Bab IV dan V |
-| Zahra Hurriyah F.Q. | 2610501098 | Rumusan masalah, tujuan, subbab stack dan queue, daftar isi |# IMPLEMENTASI-STRUKTUR-DATA-DAN-ALGORITMA-PADA-SISTEM-MANAJEMEN-INVENTARIS-BARANG-GUDANG-BERBASIS-C-
+| Zahra Hurriyah F.Q. | 2610501098 | Rumusan masalah, tujuan, subbab stack dan queue, daftar isi |
